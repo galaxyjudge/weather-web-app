@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <form action="/" method="POST">
+            <label for="city">Enter City</label>
+            <input type="text" name="city" placeholder="Enter a city name">
+            <button action="submit">Submit</button>
+        </form>
+
+        {%if weather%}
+            <p>weather in {{city}}, {{weather.sys.country}} is {{weather.weather[0].description}}    currently</p>
+            <p>With a temperature of {{weather.main.temp}}°c but feels like {{weather.main.feels_like}}°c</p>
+        {%endif%}
+    </div>
+</body>
+</html>
