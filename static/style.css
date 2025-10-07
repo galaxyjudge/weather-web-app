@@ -1,0 +1,26 @@
+html, body{
+    height: 100%;
+    margin: 0;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 75vh;
+}
+
+.obi{
+    display: flex;
+    justify-content: center;
+    color: rgb(85, 85, 203);
+}
+
+button{
+    display: block;
+    background-color: red;
+    margin-top: 1rem;
+    margin-left: auto;
+    margin-right: auto;
+    /* margin: auto; */
+}

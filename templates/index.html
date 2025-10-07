@@ -3,20 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <!-- ../static/style.css -->
+    <!-- {{ url_for('static', filename='style.css')  }} -->
+    <title>Weather-APP</title>
 </head>
 <body>
-    <div>
-        <form action="/" method="POST">
-            <label for="city">Enter City</label>
-            <input type="text" name="city" placeholder="Enter a city name">
-            <button action="submit">Submit</button>
-        </form>
+    <div class="container">
+        <div>
+            <h2 class="obi">WEATHER APP</h2>
+            <form action="/" method="POST">
+                <label  for="city">Enter City</label>
+                <input id="city" type="text" name="city" placeholder="Enter a city name">
+                <button action="submit">Submit</button>
+            </form>
 
-        {%if weather%}
-            <p>weather in {{city}}, {{weather.sys.country}} is {{weather.weather[0].description}}    currently</p>
-            <p>With a temperature of {{weather.main.temp}}°c but feels like {{weather.main.feels_like}}°c</p>
-        {%endif%}
+            {%if weather%}
+                <div>
+                    <p>Weather in {{city}}, {{weather.sys.country}} is {{weather.weather[0].description}}    currently</p>
+                    <p>Temperature: {{weather.main.temp}}°c (Feels like {{weather.main.feels_like}}°c)</p>
+                </div>
+            {%endif%}
+        </div>
     </div>
 </body>
 </html>
