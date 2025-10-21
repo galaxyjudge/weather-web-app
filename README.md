@@ -95,4 +95,7 @@ Temperature: 24.28°C (Feels like 25.05°C)
 💡 Built with Python, Flask, and OpenWeather API  
 
 ## 📜 License
+
 This project is licensed under the **MIT License** — you’re free to use and modify it.
+I will appreciate if you can give a review of this project.
+Updates to this will come soon.
