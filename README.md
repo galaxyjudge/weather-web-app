@@ -21,7 +21,7 @@ A simple Flask-based web application that allows users to check the current weat
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/<your-username>/weather-web-app.git
+   git clone https://github.com/galaxyjudge/weather-web-app.git
    cd weather-web-app/Project
    ```
 
@@ -99,3 +99,4 @@ Temperature: 24.28°C (Feels like 25.05°C)
 This project is licensed under the **MIT License** — you’re free to use and modify it.
 I will appreciate if you can give a review of this project.
 Updates to this will come soon.
+
